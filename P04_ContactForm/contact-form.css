@@ -1,0 +1,87 @@
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #888;
+    margin: 0;
+    padding: 50px 20px;
+}
+
+form {
+    width: 520px;
+    margin: 0 auto;
+    padding: 20px 30px 30px;
+    background: #F7F7F7;
+    border: 1px solid #EBEBEB;
+}
+
+h1 {
+    margin: 10px 0 0 0;
+    padding-left: 50px;
+    font-size: 2em;
+    letter-spacing: -2px;
+}
+
+h2 {
+    margin: 0 0 8px 0;
+    padding-left: 50px;
+    font-size: 0.75em;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #E5E5E5;
+    margin: 0 0 25px;
+}
+
+.row {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.row label,
+.row .spacer {
+    width: 80px;
+    margin: 8px 8px 0 0;
+    text-align: right;
+    font-size: 0.8em;
+    flex-shrink: 0;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    box-sizing: border-box;
+    width: 315px;
+    padding: 8px 8px;
+    border: 2px solid #EBEBEB;
+    background: #FFF;
+    color: #888;
+    font-size: 0.8em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+textarea {
+    height: 100px;
+    font-family: "Courier New", monospace;
+    resize: none;
+}
+
+select {
+    height: 38px;
+    padding: 6px 8px;
+    background: #FFF;
+}
+
+input[type="submit"] {
+    width: 195px;
+    padding: 10px;
+    border: none;
+    background: #E27575;
+    color: #FFF;
+    font-size: 0.85em;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 2px;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+}

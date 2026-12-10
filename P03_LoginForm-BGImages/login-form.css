@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css?family=Comfortaa:700|Open+Sans:400,700');
+
+body {
+    background: #927057;
+    color: #ffffff;
+    padding: 20px;
+    font-family: 'Comfortaa', sans-serif;
+}
+
+main {
+    position: relative;
+    width: 470px;
+    margin: 50px auto 0;
+    padding: 50px 60px 70px 60px;
+    background: #d5c395;
+}
+
+main:before {
+    position: absolute;
+    top: -30px;
+    left: 259px;
+    background: url(images/triangle.png) no-repeat 0 0;
+    display: block;
+    height: 35px;
+    width: 68px;
+    content: "";
+}
+
+h1 {
+    margin: 0 0 25px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.6em;
+    font-weight: 400;
+}
+
+footer {
+    font-size: 1em;
+    color: #EFE1C4;
+    text-align: center;
+    margin-top: 10px;
+}
+
+div.image-container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+div.image-container img {
+    border: 5px solid #d5c395;
+    height: 123px;
+}
+
+input[type="text"],
+input[type="password"] {
+    display: block;
+    outline: none;
+    border: none;
+    padding: 10px 10px 10px 60px;
+    width: 85%;
+    font-size: 1.1em;
+    color: #927057;
+    border-radius: 5px;
+    margin-bottom: 30px;
+    background-color: #efe1c4;
+    background-repeat: no-repeat;
+    background-position: 12px 11px;   /* same spot the <img> used to occupy */
+}
+
+input[type="text"] {
+    background-image: url(images/user.png);
+}
+
+input[type="password"] {
+    background-image: url(images/pass.png);
+}
+
+input[type="submit"] {
+    outline: none;
+    border: none;
+    background: #927057;
+    padding: 10px;
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #d5c395;
+    border-radius: 5px;
+    cursor: pointer;
+}
